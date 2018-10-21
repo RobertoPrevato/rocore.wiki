@@ -9,7 +9,7 @@ That cause a `TypeError` exception when using the default `JSONEncoder` class.
 Example:
 ```python
 from datetime import datetime, date, time
-from rocore.serialization import json
+from rocore import json
 
 # a datetime is serialized in isoformat
 data = json.dumps({'value': datetime(2016, 3, 26, 3, 0, 0)})
