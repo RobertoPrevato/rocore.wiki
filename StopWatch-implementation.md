@@ -1,3 +1,6 @@
+`rocore` includes an implementation of `StopWatch` class, edited from: Python Cookbook, 3rd Edition by Brian K. Jones, David Beazley.
+
+```python
 import time
 import pytest
 from rocore.diagnostics import StopWatch
@@ -20,3 +23,5 @@ def test_stopwatch_with_context_manager():
 
     assert pytest.approx(0.01, .1) == a.elapsed_s
     assert pytest.approx(a.elapsed_ms, .1) == a.elapsed_s * 1000
+
+```
