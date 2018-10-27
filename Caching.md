@@ -22,5 +22,5 @@ By default, an instance of `Cache` keeps at most 500 items, removing the oldest 
 ```python
 from rocore.caching import Cache
 
-cache = Cache(max_size=1000)
+cache = Cache(max_size=20)
 ```
