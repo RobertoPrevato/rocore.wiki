@@ -1,6 +1,6 @@
-`rocore` includes an implementation of models annotations, using `descriptors`, to validate business objects. It is elaborated from a technique described in the book `Fluent Python` by [Luciano Ramalho](https://www.oreilly.com/people/27c09-luciano-ramalho), with an interesting addition: automatic generation of constructors (`__init__` methods) for classes that don't define one, but have model annotations.
+`rocore` includes an implementation of models annotations, using `descriptors`, to validate business objects. It is elaborated from a technique described in the book `Fluent Python` by [Luciano Ramalho](https://www.oreilly.com/people/27c09-luciano-ramalho), with an interesting addition: automatic generation of constructors (`&#95;&#95;init&#95;&#95;` methods) for classes that don't define one, but have model annotations.
 
-## Automatic generation of __init__
+## Automatic generation of &#95;&#95;init&#95;&#95;
 Given a model defined like in this example:
 ```python
 from rocore.models import Model, String, Int
@@ -12,7 +12,7 @@ class Address(Model):
     house_number = Int()
     apartment_number = Int()
 ```
-such class obtains at definition time (only once at runtime), a dynamically generated `__init__` method like this:
+such class obtains at definition time (only once at runtime), a dynamically generated `&#95;&#95;init&#95;&#95;` method like this:
 
 ```python
 def __init__(self,
@@ -28,4 +28,9 @@ def __init__(self,
     self.apartment_number = apartment_number
 ```
 
-If an `__init__` method is defined in the class or any parent, this generation doesn't happen. This feature can be disabled and **must** be disabled if classes are defined from user's input.
+If an `&#95;&#95;init&#95;&#95;` method is defined in the class or any parent, this generation doesn't happen. This feature can be disabled and **must** be disabled if classes are defined from user's input.
+
+To disable, configure this environmental variable:
+```bash
+ROCOREDISABLEEXEC=1
+```
