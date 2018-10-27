@@ -48,7 +48,7 @@ def __init__(self,
 ```
 If `__debug__` is True, generated code is saved inside a folder `built`, in files, which enables debugging. Otherwise, the code is evaluated in memory. This feature is implemented using `exec`.
 
-If an `__init__` method is defined in the class or any parent, this generation doesn't happen. This feature can be disabled and **must** be disabled if classes are defined from user's input.
+If an `__init__` method is defined in the class or any parent, this generation doesn't happen. This feature can be disabled and **must** be disabled if classes are defined from users' input.
 
 To disable, configure this environmental variable:
 ```bash
