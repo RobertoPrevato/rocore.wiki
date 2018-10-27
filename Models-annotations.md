@@ -31,7 +31,7 @@ class Address(Model):
     house_number = Int()
     apartment_number = Int()
 ```
-such class obtains at definition time (only once at runtime), a dynamically generated `&#95;&#95;init&#95;&#95;` method like this:
+such class obtains at definition time (only once at runtime), a dynamically generated `__init__` method like this:
 
 ```python
 def __init__(self,
