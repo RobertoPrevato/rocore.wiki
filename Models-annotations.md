@@ -28,7 +28,7 @@ def __init__(self,
     self.apartment_number = apartment_number
 ```
 
-If an `&#95;&#95;init&#95;&#95;` method is defined in the class or any parent, this generation doesn't happen. This feature can be disabled and **must** be disabled if classes are defined from user's input.
+If an `__init__` method is defined in the class or any parent, this generation doesn't happen. This feature can be disabled and **must** be disabled if classes are defined from user's input.
 
 To disable, configure this environmental variable:
 ```bash
