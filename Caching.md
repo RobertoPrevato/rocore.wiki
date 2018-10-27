@@ -24,3 +24,17 @@ from rocore.caching import Cache
 
 cache = Cache(max_size=20)
 ```
+
+## Cache with expiration policy
+The following example shows how to configure a `Cache` object, to consider valid only objects that are cached in the last 30 seconds.
+
+```python
+from rocore.caching import Cache, CachedItem
+
+def expiration(item: CachedItem) -> bool:
+    if (datetime.utcnow() - item.time).total_seconds() > 30:
+        return True
+    return False
+
+cache = Cache(expiration_policy=expiration)
+```
