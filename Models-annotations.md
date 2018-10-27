@@ -1,4 +1,4 @@
-`rocore` includes an implementation of models annotations, using `descriptors`, to validate business objects. It is elaborated from a technique described in the book `Fluent Python` by [Luciano Ramalho](https://www.oreilly.com/people/27c09-luciano-ramalho), with an interesting addition: automatic generation of constructors (`&#95;&#95;init&#95;&#95;` methods) for classes that don't define one, but have model annotations.
+`rocore` includes an implementation of models annotations, using `descriptors`, to validate business objects. It is elaborated from a technique described in the book `Fluent Python` by [Luciano Ramalho](https://www.oreilly.com/people/27c09-luciano-ramalho), with an interesting addition: automatic generation of constructors (`__init__` methods) for classes that don't define one, but have model annotations.
 
 ## Automatic generation of &#95;&#95;init&#95;&#95;
 Given a model defined like in this example:
