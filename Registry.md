@@ -37,3 +37,28 @@ assert isinstance(x, TwoRule)
 assert x.c == 100
 assert x.d == 200
 ```
+
+Or, by explicit type name:
+
+```python
+# for example, imagine a class to store some output, that can be configured to use different implementations
+
+class OutputStore(Registry):
+    pass
+
+class FileSystemOutputStore(OutputStore):
+
+    type_name = 'fs'
+
+    def __init__(self, file_name):
+        self.file_name = file_name
+
+
+class MySqlOutputStore(OutputStore):
+    
+    type_name = 'mysql'
+
+    def __init__(self, connection_string):
+        self.connection_string = connection_string
+
+```
