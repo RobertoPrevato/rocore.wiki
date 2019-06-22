@@ -1,6 +1,9 @@
 `rocore` includes a base class for classes that can be instantiated from configuration dictionaries.
 
 ```python
+from rocore.registry import Registry
+
+
 class Rule(Registry):
     pass
 
