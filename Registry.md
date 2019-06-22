@@ -1,4 +1,4 @@
-`rocore` includes a base class for classes that can be instantiated from configuration dictionaries.
+`rocore` includes a base class for classes that can be instantiated from configuration dictionaries. This is to handle configurable objects whose concrete type is not known before hand.
 
 ```python
 from rocore.registry import Registry
